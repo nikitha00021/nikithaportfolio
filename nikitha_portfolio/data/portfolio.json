@@ -1,0 +1,72 @@
+{
+  "name": "Mangali Nikitha",
+  "role": "B.Tech Student · ",
+  "tagline": "Learning, creating, and turning ideas into visuals.",
+  "location": "Proddatur, Andhra Pradesh, India",
+  "about": "I’m a B.Tech student who enjoys exploring creativity through video editing, photo editing, and AI-generated visuals. I create and edit because the process makes me happy and gives me personal satisfaction. I’m always curious to learn something new and improve with every project.",
+  "education": [
+    {
+      "period": "2024 — 2028",
+      "course": "B.Tech",
+      "school": "Currently pursuing · 3rd Year",
+      "detail": "Undergraduate degree in progress."
+    },
+    {
+      "period": "2022 — 2024",
+      "course": "Intermediate",
+      "school": "Sree Vidhya Junior College, Proddatur",
+      "detail": "Completed intermediate education."
+    },
+    {
+      "period": "Through 2022",
+      "course": "Secondary School (Class 5–10)",
+      "school": "Jeevan Jyothi High School, Proddatur",
+      "detail": "Completed 10th standard in 2022."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Video Editing",
+      "level": "Creative practice"
+    },
+    {
+      "name": "Photo Editing",
+      "level": "Creative practice"
+    },
+    {
+      "name": "AI Image Generation",
+      "level": "Exploring and creating"
+    },
+    {
+      "name": "Visual Creativity",
+      "level": "Personal interest"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Video Editing",
+      "type": "Creative work",
+      "description": "Personal video edits created to explore storytelling, timing, and visual mood."
+    },
+    {
+      "title": "Photo Editing",
+      "type": "Visual design",
+      "description": "Photo edits and creative compositions made for personal enjoyment and satisfaction."
+    },
+    {
+      "title": "AI Visual Experiments",
+      "type": "Digital creativity",
+      "description": "Exploring AI-assisted image creation and different visual styles."
+    }
+  ],
+  "languages": [
+    "English",
+    "Telugu"
+  ],
+  "certifications": [],
+  "contact": {
+    "email": "nikitha00021@gmail.com",
+    "whatsapp": "9491235948",
+    "instagram": "nikki._.1021"
+  }
+}
